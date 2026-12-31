@@ -5,6 +5,8 @@
 Builder and Cloud Engineer in Santiago, Chile. 10 years of working with teams and building interesting things together.
 These days having AI delirium and making whatever the business needs.
 
+I build [Anvil](https://anvil.neorgon.com/) and [Neorgon](https://neorgon.com/). I publish as [Luciano Adonis Villarroel](https://orcid.org/0009-0008-8239-8011) and write as [Luciano Adonis](https://log.devschile.cl/author/luciano/).
+
 **Building**
 - [neorgon.com](https://neorgon.com): single-purpose tools, free and local, built with Claude Code
 - [neorgon-forge](https://github.com/LucianoAdonis/neorgon-forge): Claude Code skills to scope, do and explain hard work
